@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="step-budget-stairs" x1="7" y1="10" x2="25" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69B9FF"/>
+      <stop offset="1" stop-color="#324DE2"/>
+    </linearGradient>
+  </defs>
+  <path d="M6.5 28.5H27.5" stroke="#6277BA" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M8 21.5H13.5V26H8V21.5Z" fill="url(#step-budget-stairs)"/>
+  <path d="M13.5 16.5H19V26H13.5V16.5Z" fill="url(#step-budget-stairs)"/>
+  <path d="M19 11.5H24.5V26H19V11.5Z" fill="url(#step-budget-stairs)"/>
+  <path d="M29 7V29" stroke="#E5594F" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

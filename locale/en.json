@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Step budget",
+    "description": "Caps each user turn at a configurable number of model steps, warns near the limit, then blocks tools so the agent must wrap up."
+  }
+}

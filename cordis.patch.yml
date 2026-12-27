@@ -1,0 +1,9 @@
+- insert:
+    - id: dsh-step-budget
+      name: '@local/dsh-step-budget'
+      config:
+        enabled: true
+        maxSteps: 30
+        warnRatio: 0.75
+        graceSteps: 1
+        announceStart: true

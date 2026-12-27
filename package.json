@@ -1,0 +1,37 @@
+{
+  "name": "@local/dsh-step-budget",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Per-turn model-step budget for DSH: warns near the limit, then blocks tools so the agent wraps up.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "tests",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2 || ^0.4.0-rc.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "^0.3.0-rc.2 || ^0.4.0-rc.1",
+    "@deepseek-ai/schemastery": "^3.20.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/step-budget.test.mjs"
+  }
+}
